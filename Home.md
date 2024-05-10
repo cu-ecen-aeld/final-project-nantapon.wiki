@@ -1,7 +1,7 @@
 # Overview
 The project will create a network simulator in a Linux SBC with easy-to-use web UI.
 
-When testing applications, developers may need to test the application under various network condition e.g., low bandwidth link or satellite link to test the user experience. This project will be helpful for developers who are not familiar with Linux networking system to quickly set up the network environments.
+When testing applications, developers may need to test the application under various network condition e.g., low-bandwidth link, high-loss link or satellite link to test the user experience. This project will be helpful for developers who are not familiar with Linux networking system to quickly and confidently set up the network environments with desired characteristics.
 
 The network simulator will have the following capabilities:
   * Simulate latency
@@ -21,28 +21,28 @@ We will use buildroot.
 # Hardware Platform
 We plan to use rock5b. The current release of buildroot supports rock5b: [Link](https://github.com/buildroot/buildroot/tree/master/board/radxa/rock5b)
 
+We choose rock5b instead of raspberry pi 3b because Raspberry pi's gigabit Ethernet is connected to USB hub and has less bandwidth.
+
 # Open Source Projects Used
 The open source projects we used:
   * civetweb for embedded web server
+  * cJSON for processing json in C
   * svelte for writing front end
   * tailwindcss and shadcn-svelte for UI components
 
 # Previously Discussed Content
-We write C code to read/write profiles, executing 'tc' commands.
+We write C code to read/write profiles, executing 'tc' commands. The course content on system programming is helpful.
 
 # New Content
   * Linux networking
-  * Embedded frontend development
+  * Embedded frontend web server
+  * Web UI
 
 # Shared Material
 N/A
 
 # Source Code Organization
-Buildroot Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Buildroot Repository and application code are hosted at [Link](https://github.com/nantapon/final-project-assignment-nantapon).
 
 # Schedule Page
 [Link](https://github.com/users/nantapon/projects/1/views/1)
