@@ -34,7 +34,7 @@ The open source projects we used:
 We write C code to read/write profiles, executing 'tc' commands. The course content on system programming is helpful.
 
 # New Content
-  * Linux networking
+  * Linux networking. [Network Principles in Practice](https://www.coursera.org/learn/npp-linux-networking) also offered by Boulder is very heplful.  
   * Embedded frontend web server
   * Web UI
 
