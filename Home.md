@@ -25,10 +25,10 @@ We choose rock5b instead of raspberry pi 3b because Raspberry pi's gigabit Ether
 
 # Open Source Projects Used
 The open source projects we used:
-  * civetweb for embedded web server
-  * cJSON for processing json in C
-  * svelte for writing front end
-  * tailwindcss and shadcn-svelte for UI components
+  * [civetweb](https://github.com/civetweb/civetweb) for embedded web server
+  * [cJSON](https://github.com/DaveGamble/cJSON) for processing json in C
+  * [svelte](https://svelte.dev/) for writing front end
+  * [tailwindcss](https://tailwindcss.com/) and [shadcn-svelte](https://shadcn-svelte.com/) for UI components
 
 # Previously Discussed Content
 We write C code to read/write profiles, executing 'tc' commands. The course content on system programming is helpful.
