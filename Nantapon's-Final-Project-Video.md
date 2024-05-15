@@ -19,4 +19,4 @@ My most difficult challenge when implementing this project were:
 ## Lessons Learned
 The most important topics I learned from this project were:
 * Buildroot may not rebuild packages correctly.  
-* Frontend developers are doing amazing work.
+* Frontend developers are doing amazing work building beautiful, detail-oriented UI.
