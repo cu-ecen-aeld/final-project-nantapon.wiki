@@ -46,3 +46,6 @@ Buildroot Repository and application code are hosted at [Link](https://github.co
 
 # Schedule Page
 [Link](https://github.com/users/nantapon/projects/1/views/1)
+
+# Student Video Demo
+[Link](https://github.com/cu-ecen-aeld/final-project-nantapon/wiki/Nantapon's-Final-Project-Video)
