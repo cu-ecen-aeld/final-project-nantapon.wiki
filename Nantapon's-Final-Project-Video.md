@@ -3,7 +3,7 @@
 This page provide's an overview of Nantapon's contribution to the AESD Final Project 'Network Simulator'
 
 # Video Outline
-See <TODO: insert link to video>
+See [Link](https://youtu.be/8Jf8rlgyHK4)
 
 The video demonstrates:
 * Setting up route on host
